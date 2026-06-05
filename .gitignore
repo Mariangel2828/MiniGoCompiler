@@ -1,0 +1,38 @@
+# Binaries
+minigoc
+minigoc.exe
+*.exe
+
+# ANTLR4-generated files
+syntaxchecker/generated/*.go
+syntaxchecker/generated/*.interp
+syntaxchecker/generated/*.tokens
+
+# ANTLR jar
+antlr-*.jar
+
+# LLVM intermediate files
+*.ll
+*.bc
+*.s
+*.o
+
+# Go
+*.test
+*.out
+go.sum
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+hs_err_pid*.log

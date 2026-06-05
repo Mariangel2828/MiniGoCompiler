@@ -1,0 +1,11 @@
+package main;
+
+func main() {
+    var i int = 0;
+    for i < 10 {
+        if i % 2 == 0 {
+            println(i);
+        };
+        i = i + 1;
+    };
+};

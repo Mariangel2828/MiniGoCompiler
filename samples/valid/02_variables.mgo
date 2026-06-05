@@ -1,0 +1,11 @@
+package main;
+
+var globalX int = 100;
+
+func main() {
+    var a int = 5;
+    var b int = 10;
+    var c int;
+    c = (a + b) * 2;
+    println(c);
+};
